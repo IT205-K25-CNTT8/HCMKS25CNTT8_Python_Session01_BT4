@@ -25,8 +25,7 @@ print("Thông báo: Dữ liệu hợp lệ. Monitor sẵn sàng kết nối!")
 #So sánh:
 #| Tiêu chí    | Giải pháp 1 | Giải pháp 2    
 #| Bộ nhớ      | Ít biến hơn | Nhiều biến hơn 
-#| Độ ngắn gọn | Ngắn hơn    | Dài hơn        
-#| Dễ debug    | Khó hơn     | Dễ hơn         
+#| Độ ngắn gọn | Ngắn hơn    | Dài hơn            
 
 #Chọn giải pháp
 #Giải pháp 1: Ép kiểu trực tiếp khi nhập
